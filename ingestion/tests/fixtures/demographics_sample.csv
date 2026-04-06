@@ -1,0 +1,11 @@
+District,State,Population,Literacy_Rate,Sex_Ratio,SC_Pct,ST_Pct,Urban_Pct
+Bengaluru Urban,Karnataka,9621551,88.5,908,14.2,3.1,91.6
+Mumbai,Maharashtra,12442373,89.2,832,13.0,1.8,100.0
+Chennai,Tamil Nadu,7088000,90.1,989,19.4,1.2,100.0
+Kolkata,West Bengal,4496694,87.1,899,14.5,0.6,100.0
+New Delhi,Delhi,2193000,86.3,868,16.8,0.2,100.0
+Lucknow,Uttar Pradesh,4589838,72.5,896,21.3,0.4,62.8
+Jaipur,Rajasthan,6663971,76.4,861,18.0,3.8,40.1
+Pune,Maharashtra,9429408,87.2,915,12.1,2.7,84.4
+Hyderabad,Telangana,3943323,83.3,945,15.3,5.1,84.1
+Ahmedabad,Gujarat,7208200,86.6,897,9.2,1.9,91.8

@@ -1,0 +1,11 @@
+market,district,state,commodity,variety,grade,min_price,max_price,modal_price,arrival_date
+Bengaluru,Bengaluru Urban,Karnataka,Onion,Nasik,FAQ,1200,1800,1500,01/06/2023
+Mumbai APMC,Mumbai,Maharashtra,Onion,Nasik,FAQ,1300,1900,1600,01/06/2023
+Chennai Koyambedu,Chennai,Tamil Nadu,Tomato,Local,FAQ,800,1400,1100,01/06/2023
+Kolkata Koley,Kolkata,West Bengal,Potato,Local,FAQ,600,900,750,01/06/2023
+Delhi Azadpur,New Delhi,Delhi,Onion,Nasik,FAQ,1100,1700,1400,01/06/2023
+Lucknow Mandi,Lucknow,Uttar Pradesh,Wheat,Sharbati,Grade A,2100,2300,2200,01/06/2023
+Jaipur Mandi,Jaipur,Rajasthan,Wheat,Sharbati,Grade A,2050,2250,2150,01/06/2023
+Pune APMC,Pune,Maharashtra,Onion,Nasik,FAQ,1250,1850,1550,01/06/2023
+Hyderabad Mandi,Hyderabad,Telangana,Rice,BPT,FAQ,3200,3600,3400,01/06/2023
+Ahmedabad Mandi,Ahmedabad,Gujarat,Groundnut,Bold,FAQ,5800,6200,6000,01/06/2023

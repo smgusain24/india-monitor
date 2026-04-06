@@ -1,0 +1,11 @@
+Constituency_Name,Candidate,Party,Votes,Vote_Share_Percentage,Margin,Position,Turnout_Percentage,State_Name,Year,District_Name,Total_Votes_Polled,Total_Electors
+Bengaluru Central,Ramesh Kumar,INC,85000,42.5,12000,1,65.2,Karnataka,2019,Bengaluru Urban,200000,306900
+Bengaluru South,Priya Sharma,BJP,92000,46.0,18000,1,67.8,Karnataka,2019,Bengaluru Urban,200000,295000
+Mumbai North,Anil Desai,INC,78000,39.0,5000,1,62.5,Maharashtra,2019,Mumbai,200000,320000
+Chennai Central,Murugan S,DMK,67000,55.2,28000,1,58.9,Tamil Nadu,2019,Chennai,121400,206100
+Kolkata North,Sudip Banerjee,AITC,82000,52.3,21000,1,72.1,West Bengal,2019,Kolkata,156700,217400
+New Delhi,Meenakshi Lekhi,BJP,95000,47.5,22000,1,64.3,Delhi,2019,New Delhi,200000,312500
+Lucknow,Rajnath Singh,BJP,180000,57.8,47302,1,55.9,Uttar Pradesh,2019,Lucknow,311500,556700
+Jaipur,Ramcharan Bohra,BJP,103000,51.5,24000,1,67.2,Rajasthan,2019,Jaipur,200000,297800
+Pune,Girish Bapat,BJP,112000,46.3,30000,1,58.4,Maharashtra,2019,Pune,241900,414500
+Hyderabad,Asaduddin Owaisi,AIMIM,98000,57.9,28000,1,47.5,Telangana,2019,Hyderabad,169300,356700
