@@ -17,8 +17,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Ingestion — Elections
 
-- [ ] **ELEC-01**: ECI Lok Sabha results ingested and LGD-normalised (1977–2024 minimum)
-- [ ] **ELEC-02**: Key fields stored: constituency, winner, party, votes, margin, turnout
+- [x] **ELEC-01**: ECI Lok Sabha results ingested and LGD-normalised (1977–2024 minimum)
+- [x] **ELEC-02**: Key fields stored: constituency, winner, party, votes, margin, turnout
 
 ### Data Ingestion — Agriculture
 
@@ -145,8 +145,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 2 | Pending |
 | DATA-05 | Phase 2 | Pending |
-| ELEC-01 | Phase 1 | Pending |
-| ELEC-02 | Phase 1 | Pending |
+| ELEC-01 | Phase 1 | Complete |
+| ELEC-02 | Phase 1 | Complete |
 | AGRI-01 | Phase 1 | Pending |
 | AGRI-02 | Phase 1 | Pending |
 | AGRI-03 | Phase 1 | Pending |
