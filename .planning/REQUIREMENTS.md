@@ -33,8 +33,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Ingestion — Demographics
 
-- [ ] **DEMO-01**: Census 2011 district-level indicators ingested (population, literacy, sex ratio, SC/ST %, urban %)
-- [ ] **DEMO-02**: NFHS-5 health indicators ingested (stunting, anaemia, vaccination rates)
+- [x] **DEMO-01**: Census 2011 district-level indicators ingested (population, literacy, sex ratio, SC/ST %, urban %)
+- [x] **DEMO-02**: NFHS-5 health indicators ingested (stunting, anaemia, vaccination rates)
 
 ### Backend API
 
@@ -152,8 +152,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | AGRI-03 | Phase 1 | Pending |
 | CRIM-01 | Phase 1 | Pending |
 | CRIM-02 | Phase 1 | Pending |
-| DEMO-01 | Phase 1 | Pending |
-| DEMO-02 | Phase 1 | Pending |
+| DEMO-01 | Phase 1 | Complete |
+| DEMO-02 | Phase 1 | Complete |
 | API-01 | Phase 3 | Pending |
 | API-02 | Phase 3 | Pending |
 | API-03 | Phase 3 | Pending |

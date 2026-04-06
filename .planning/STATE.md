@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 ## Current Position
 
 Phase: 1 of 6 (Data Foundation)
-Plan: 2 of TBD in current phase
+Plan: 3 of TBD in current phase
 Status: In progress
-Last activity: 2026-04-06 — Plan 01b complete: shared lib modules (db, lgd_resolver, unmatched_log) and seed scripts (seed_lgd, seed_aliases)
+Last activity: 2026-04-06 — Plan 01-03 complete: Census 2011 + NFHS-5 demographics ingestion script with LGD normalisation
 
 Progress: [██░░░░░░░░] 10%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 3.5 min
-- Total execution time: 0.12 hours
+- Total plans completed: 3
+- Average duration: 3 min
+- Total execution time: 0.13 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-data-foundation | 2 | 7 min | 3.5 min |
+| 01-data-foundation | 3 | 9 min | 3 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01a (3 min), 01-01b (4 min)
+- Last 5 plans: 01-01a (3 min), 01-01b (4 min), 01-03 (2 min)
 - Trend: Stable
 
 *Updated after each plan completion*
@@ -54,6 +54,9 @@ Recent decisions affecting current work:
 - 01-01b: seed_lgd.py uses three-tier source: data.gov.in API → lgdirectory portal → local CSV fallback
 - 01-01b: district_aliases.source values: lgd (canonical), manual (hardcoded), auto (suffix-stripped)
 - 01-01b: unmatched_districts.log is append-only flat file — no DB writes on miss, never blocks ingestion
+- 01-03: Census 2011 percentage columns derived from raw count columns when absent — handles Kaggle mirror CSV variant
+- 01-03: NFHS-5 year=2021 (midpoint of 2019-21 fieldwork period); IMR/MMR gracefully skipped if state-level only
+- 01-03: Local CSV fallback checked before download for both Census and NFHS-5 sources
 
 ### Pending Todos
 
@@ -69,5 +72,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-04-06
-Stopped at: Completed 01-01b-PLAN.md — shared lib modules and seed scripts created
+Stopped at: Completed 01-03-PLAN.md — Census 2011 + NFHS-5 demographics ingestion script
 Resume file: None
