@@ -23,16 +23,16 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 ## Current Position
 
 Phase: 1 of 6 (Data Foundation)
-Plan: 5 of 7 in current phase
+Plan: 6 of 7 in current phase
 Status: In progress
-Last activity: 2026-04-06 — Plan 01-05 complete: Agmarknet backfill + Celery daily cron + crop production ingestion
+Last activity: 2026-04-06 — Plan 01-04 complete: NCRB crime ingestion with CSV/PDF fallback, per-capita normalisation, data quality metadata
 
 Progress: [███░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 5
+- Total plans completed: 6
 - Average duration: 4 min
 - Total execution time: 0.33 hours
 
@@ -40,10 +40,10 @@ Progress: [███░░░░░░░] 20%
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-data-foundation | 5 | 22 min | 4 min |
+| 01-data-foundation | 6 | 26 min | 4 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01a (3 min), 01-01b (4 min), 01-02 (4 min), 01-03 (2 min), 01-05 (6 min)
+- Last 5 plans: 01-01b (4 min), 01-02 (4 min), 01-03 (2 min), 01-05 (6 min), 01-04 (4 min)
 - Trend: Stable
 
 *Updated after each plan completion*
@@ -78,6 +78,10 @@ Recent decisions affecting current work:
 - 01-05: Mandi-to-district resolution: try district field first (threshold=85), fall back to mandi_name (threshold=80)
 - 01-05: Raw API responses saved to local filesystem during Phase 1; S3 migration path commented in code for Phase 6
 - 01-05: State name mapping for crop production uses simple dict from lgd_districts (SELECT DISTINCT state_lgd_code, state_name)
+- 01-04: NCRB LGD resolution threshold=75 (vs standard 85) for abbreviation-heavy NCRB district names
+- 01-04: Zero-submission districts inserted with crime_count=0, data_quality='missing' — never silently omitted
+- 01-04: Scanned-image PDFs (2015-2017 NCRB) flagged as data_quality='partial' — OCR pipeline deferred to future plan
+- 01-04: YEAR_MAPPINGS dict at module level for NCRB format changes 2015-2023 — extensible without function changes
 
 ### Pending Todos
 
@@ -92,5 +96,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-04-06
-Stopped at: Completed 01-05-PLAN.md — Agmarknet backfill, Celery cron, and crop production ingestion created
+Stopped at: Completed 01-04-PLAN.md — NCRB crime ingestion with CSV/PDF fallback, per-capita normalisation, and zero-submission flagging
 Resume file: None

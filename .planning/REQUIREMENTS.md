@@ -28,8 +28,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Ingestion — Crime
 
-- [ ] **CRIM-01**: NCRB district-level crime data ingested and LGD-normalised (2015–2023)
-- [ ] **CRIM-02**: Crime data includes per-capita normalisation and data quality metadata (zero-submission flags)
+- [x] **CRIM-01**: NCRB district-level crime data ingested and LGD-normalised (2015–2023)
+- [x] **CRIM-02**: Crime data includes per-capita normalisation and data quality metadata (zero-submission flags)
 
 ### Data Ingestion — Demographics
 
@@ -150,8 +150,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | AGRI-01 | Phase 1 | Complete |
 | AGRI-02 | Phase 1 | Complete |
 | AGRI-03 | Phase 1 | Complete |
-| CRIM-01 | Phase 1 | Pending |
-| CRIM-02 | Phase 1 | Pending |
+| CRIM-01 | Phase 1 | Complete |
+| CRIM-02 | Phase 1 | Complete |
 | DEMO-01 | Phase 1 | Complete |
 | DEMO-02 | Phase 1 | Complete |
 | API-01 | Phase 3 | Pending |
