@@ -22,9 +22,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Ingestion — Agriculture
 
-- [ ] **AGRI-01**: Agmarknet daily mandi prices ingested and LGD-normalised
-- [ ] **AGRI-02**: Celery cron job fetches Agmarknet prices daily with staleness detection (reported_date vs fetched_at)
-- [ ] **AGRI-03**: Crop production data ingested (state-level, annual)
+- [x] **AGRI-01**: Agmarknet daily mandi prices ingested and LGD-normalised
+- [x] **AGRI-02**: Celery cron job fetches Agmarknet prices daily with staleness detection (reported_date vs fetched_at)
+- [x] **AGRI-03**: Crop production data ingested (state-level, annual)
 
 ### Data Ingestion — Crime
 
@@ -147,9 +147,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DATA-05 | Phase 2 | Pending |
 | ELEC-01 | Phase 1 | Complete |
 | ELEC-02 | Phase 1 | Complete |
-| AGRI-01 | Phase 1 | Pending |
-| AGRI-02 | Phase 1 | Pending |
-| AGRI-03 | Phase 1 | Pending |
+| AGRI-01 | Phase 1 | Complete |
+| AGRI-02 | Phase 1 | Complete |
+| AGRI-03 | Phase 1 | Complete |
 | CRIM-01 | Phase 1 | Pending |
 | CRIM-02 | Phase 1 | Pending |
 | DEMO-01 | Phase 1 | Complete |

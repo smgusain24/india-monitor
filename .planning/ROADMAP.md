@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Every ingestion script emits zero rows in `unmatched_districts.log` — no district in any dataset fails to resolve to an LGD code
   4. A SQL query for any given LGD code returns election results (1977–2024), crime data (2015–2023), demographic indicators (Census 2011 + NFHS-5), and agriculture prices without NULL dataset blocks
   5. Agmarknet Celery cron runs daily, upserts new prices, and records both `reported_date` and `fetched_at` so staleness is detectable
-**Plans:** 4/7 plans executed
+**Plans:** 5/7 plans executed
   - [ ] 01-01-PLAN.md -- PostgreSQL schema, migration runner, shared libs, LGD master + alias seeding
   - [ ] 01-02-PLAN.md -- Election results ingestion (Lok Dhaba CSV, 1977-2024)
   - [ ] 01-03-PLAN.md -- Demographics ingestion (Census 2011 + NFHS-5)
@@ -102,7 +102,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Foundation | 4/7 | In Progress|  |
+| 1. Data Foundation | 5/7 | In Progress|  |
 | 2. Map Tiles | 0/TBD | Not started | - |
 | 3. Backend API | 0/TBD | Not started | - |
 | 4. Interactive Map + SvelteKit Shell | 0/TBD | Not started | - |

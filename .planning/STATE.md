@@ -23,31 +23,30 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 ## Current Position
 
 Phase: 1 of 6 (Data Foundation)
-Plan: 3 of TBD in current phase
+Plan: 5 of 7 in current phase
 Status: In progress
-Last activity: 2026-04-06 — Plan 01-03 complete: Census 2011 + NFHS-5 demographics ingestion script with LGD normalisation
+Last activity: 2026-04-06 — Plan 01-05 complete: Agmarknet backfill + Celery daily cron + crop production ingestion
 
-Progress: [██░░░░░░░░] 10%
+Progress: [███░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
-- Average duration: 3 min
-- Total execution time: 0.13 hours
+- Total plans completed: 5
+- Average duration: 4 min
+- Total execution time: 0.33 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-data-foundation | 3 | 9 min | 3 min |
+| 01-data-foundation | 5 | 22 min | 4 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01a (3 min), 01-01b (4 min), 01-03 (2 min)
+- Last 5 plans: 01-01a (3 min), 01-01b (4 min), 01-02 (4 min), 01-03 (2 min), 01-05 (6 min)
 - Trend: Stable
 
 *Updated after each plan completion*
-| Phase 01-data-foundation P02 | 4 | 1 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -74,6 +73,11 @@ Recent decisions affecting current work:
 - [Phase 01-data-foundation]: 01-02: Lok Dhaba (TCPD) primary election source — pre-cleaned CSVs; ECI 2024 CSV is optional supplement
 - [Phase 01-data-foundation]: 01-02: Constituency-to-district mapping is approximate — use explicit district column when available, fuzzy match constituency name as fallback
 - [Phase 01-data-foundation]: 01-02: Multi-candidate column name resolution handles Lok Dhaba CSV version variability without code changes
+- 01-05: COMMODITIES list has 26 items — names match data.gov.in API commodity field values; adjustment may be needed based on actual API response
+- 01-05: Beat schedule at crontab(hour=0, minute=30) UTC = 06:00 IST (IST=UTC+5:30)
+- 01-05: Mandi-to-district resolution: try district field first (threshold=85), fall back to mandi_name (threshold=80)
+- 01-05: Raw API responses saved to local filesystem during Phase 1; S3 migration path commented in code for Phase 6
+- 01-05: State name mapping for crop production uses simple dict from lgd_districts (SELECT DISTINCT state_lgd_code, state_name)
 
 ### Pending Todos
 
@@ -83,11 +87,10 @@ None yet.
 
 - Phase 1: Alias table scope unknown until each source (ECI, NCRB, Census, Agmarknet) is inspected manually. Budget 2–5 days per dataset.
 - Phase 1: ECI and NCRB older PDFs may use pre-Unicode encodings or be scanned images — OCR fallback paths may be needed.
-- Phase 1: Agmarknet has no official API — scraping approach and rate limits need investigation before Celery task is written.
 - Phase 2: India-compliant boundary source (Bhuvan vs MapmyIndia vs OGD) needs hands-on validation of LGD code coverage before committing.
 
 ## Session Continuity
 
 Last session: 2026-04-06
-Stopped at: Completed 01-02-PLAN.md — election ingestion script (ingest_elections.py) created
+Stopped at: Completed 01-05-PLAN.md — Agmarknet backfill, Celery cron, and crop production ingestion created
 Resume file: None
