@@ -1,0 +1,36 @@
+# india-pulse ingestion dependencies
+# Pin versions per RESEARCH.md standard stack
+
+# --- Core ---
+psycopg[binary]>=3.1         # PostgreSQL adapter (psycopg3); 3x faster COPY, async support
+pandas>=2.0                  # DataFrame manipulation, CSV/Excel parsing
+requests>=2.31               # HTTP client for API calls and HTML downloads
+
+# --- PDF extraction ---
+tabula-py>=2.9               # PDF table extraction (text-based PDFs, lattice+stream modes)
+camelot-py[base]>=0.11       # PDF table extraction (complex layouts, better lattice handling)
+# System deps: ghostscript (for camelot), tkinter
+# OCR fallback (install separately if NCRB PDFs are scanned images):
+#   pytesseract>=0.3  pdf2image>=1.16
+#   System: tesseract-ocr poppler-utils
+
+# --- Task queue and scheduling ---
+celery>=5.3                  # Task queue + Beat scheduler for daily Agmarknet cron
+redis>=5.0                   # Redis client (Celery broker and result backend)
+
+# --- District name matching ---
+rapidfuzz>=3.6               # Fuzzy string matching for alias seeding (MIT, C++ speed)
+
+# --- Configuration ---
+python-dotenv>=1.0           # Load DATABASE_URL and other env vars from .env
+
+# --- HTML/web scraping (Agmarknet fallback) ---
+beautifulsoup4>=4.12         # HTML parsing
+lxml>=5.0                    # XML/HTML parser backend for BS4 (faster parsing)
+
+# --- File format support ---
+openpyxl>=3.1                # Excel (.xlsx) reading for ECI statistical reports
+
+# --- Resilience and progress ---
+tenacity>=8.2                # Retry logic with exponential backoff for Agmarknet cron
+tqdm>=4.66                   # Progress bars for long backfill runs

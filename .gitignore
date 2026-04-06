@@ -1,0 +1,30 @@
+.planning/
+
+# --- ingestion data (raw downloaded files, can be large) ---
+ingestion/data/
+
+# --- secrets ---
+.env
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Logs ---
+unmatched_districts.log
+
+# --- OS ---
+.DS_Store
+Thumbs.db
