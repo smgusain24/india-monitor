@@ -78,4 +78,8 @@ Click any district on a map, instantly see all its civic data in one unified vie
 | SvelteKit over Next.js/Nuxt | SSR for SEO, fast initial load, smaller bundle, good DX | — Pending |
 
 ---
+
+# IMPORTANT
+Absolutely no git add or commit or push commands.
+
 *Last updated: 2026-03-28 after initialization*
